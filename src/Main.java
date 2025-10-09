@@ -1,4 +1,5 @@
 import creational.CreationalPatternsDemo;
+import structural.StructuralPatternsDemo;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
@@ -10,6 +11,9 @@ public class Main {
 
         // Creational Design Patterns Demo'yu çalıştır
         CreationalPatternsDemo.main(args);
+
+        // Structural Design Patterns Demo'yu çalıştır
+        StructuralPatternsDemo.main(args);
 
         for (int i = 1; i <= 5; i++) {
             //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
